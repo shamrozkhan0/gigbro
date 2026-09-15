@@ -14,6 +14,7 @@ import Loading from "./pages/Loading.jsx"
 import EditorRoutes from "./Routes/EditorRoutes.jsx"
 import ShortReportEditor from "./components/ShortReportEditor.jsx"
 import { gig_data } from "../data2.js"
+import { huzaifaData } from "../huzaifa2nd.js"
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
           {/* Public Routes */}
           <Route path="/" element={<LandingPage />} />
           <Route path="/huzaifa/report" element={<FullReport gig_data={gig_data.report}/>} />
+          <Route path="/huzaifa/report2" element={<FullReport gig_data={huzaifaData.report}/>} />
           <Route path="*" element={<NotFound/>}/> 
 
 

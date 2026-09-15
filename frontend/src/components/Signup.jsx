@@ -1,5 +1,5 @@
 import GigBroLogo from "../images/logo.png"
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useNotification } from "../context/NotificationContext";
 import { useState } from "react";
 
@@ -141,9 +141,9 @@ const Signup = () => {
           {/* Link back to login */}
           <p className="text-right text-sm text-gray-500">
             Already have an account?{" "}
-            <button type="button" onClick={() => navigate("/login")} className="cursor-pointer font-bold text-slate-800 hover:text-emerald-600">
+            <Link type="button" to={"/auth/login"} className="cursor-pointer font-bold text-slate-800 hover:text-emerald-600">
               Login
-            </button>
+            </Link>
           </p>
 
           {/* Submit */}

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import HeroSectionImage from "../images/gig-hero-img.png"
 import {
   Sparkles,
@@ -65,10 +66,10 @@ export default function HeroSection() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <button className="flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 text-[15px] font-semibold text-white shadow-sm transition-colors hover:bg-emerald-700">
+            <Link to={"/dashboard"} className="flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-6 py-3 text-[15px] font-semibold text-white shadow-sm transition-colors hover:bg-emerald-700">
               Analyze My Gig Free
               <Sparkles className="h-4 w-4" />
-            </button>
+            </Link>
             <button className="flex items-center justify-center gap-2 rounded-lg border border-slate-200 px-6 py-3 text-[15px] font-semibold text-slate-800 transition-colors hover:bg-slate-50">
               <Play className="h-4 w-4 fill-current" />
               See How It Works

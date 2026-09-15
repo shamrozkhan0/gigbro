@@ -9,7 +9,7 @@ const ProtectedRoutes = () => {
         return <Loading/>;
     }
     if (!isAuthenticated) {
-        return <Navigate to="/" replace />;
+        return <Navigate to="/auth/login" replace />;
     }
     return <Outlet />
 }

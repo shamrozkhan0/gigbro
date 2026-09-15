@@ -58,8 +58,11 @@ def login_user(user: LoginUser, response: Response):
 def get_me(jwt_token: str = Cookie(None)):
     if not jwt_token:
         log.error("| Error jwt token not found")
-        raise HTTPException(401, "Not authenticated")
+        return {
+            "success": False
+        }
     user = verify_jwt(jwt_token)
+    print(user)
     return user
 
 

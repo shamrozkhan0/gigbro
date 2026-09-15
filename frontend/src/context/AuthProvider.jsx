@@ -16,6 +16,7 @@ const AuthProvider = ({ children }) => {
             const data = await response.json();
 
             if (!response.ok || !data.success) {
+                console.log("auth is not avaialble")
                 setIsAuthenticated(false);
                 setUser(null);
                 return;
